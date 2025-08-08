@@ -2,5 +2,6 @@
 # SPDX-License-Identifier: SUL-1.0
 
 from .resampler import Resampler
+from . import vad
 
-__all__ = ["Resampler"]
+__all__ = ["Resampler", "vad"]
