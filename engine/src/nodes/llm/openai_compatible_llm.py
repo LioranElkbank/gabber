@@ -265,9 +265,6 @@ class OpenAICompatibleLLM(node.Node):
                     tool_task = asyncio.create_task(tg.call_tools(all_tool_calls, ctx))
 
                 full_content = get_full_content_from_deltas(all_deltas)
-                logging.info(
-                    f"NEIL LLM generation completed with content: {full_content}"
-                )
                 context_message_source.push_item(
                     runtime_types.ContextMessage(
                         role=runtime_types.ContextMessageRole.ASSISTANT,
