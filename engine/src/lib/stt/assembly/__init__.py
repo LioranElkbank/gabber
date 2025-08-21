@@ -2,3 +2,7 @@
 # SPDX-License-Identifier: SUL-1.0
 
 from .assembly import Assembly
+
+__all__ = [
+    "Assembly",
+]
