@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: SUL-1.0
  */
 
-import { getSubGraph, getPreMadeSubGraph } from "@/lib/repository";
+import { getSubGraph } from "@/lib/repository";
 import { ClientPage } from "./client_page";
 
 export default async function Page({
@@ -13,19 +13,6 @@ export default async function Page({
 }) {
   const { graph } = await params;
 
-  let subgraph;
-  try {
-    // First try to load as a regular user subgraph
-    subgraph = await getSubGraph(graph);
-  } catch (error) {
-    // If that fails, try to load as a pre-made subgraph
-    try {
-      subgraph = await getPreMadeSubGraph(graph);
-    } catch (premadeError) {
-      // If both fail, rethrow the original error
-      throw error;
-    }
-  }
-
+  const subgraph = await getSubGraph(graph);
   return <ClientPage initialSubGraph={subgraph} />;
 }
