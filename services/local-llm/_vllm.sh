@@ -23,6 +23,5 @@ docker run \
   --port 7002 \
   --gpu-memory-utilization 0.9 \
   --max-model-len 32000 \
-  --limit-mm-per-prompt '{"image":8,"video":8,"audio":8}' \
   --enable-auto-tool-choice \
   --tool-call-parser hermes
