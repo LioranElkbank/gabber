@@ -239,3 +239,14 @@ gabber uses short-lived access tokens + rotating refresh tokens.
 
 ### Refresh Flow
 POST `/api/auth/refresh` with `refreshToken` → new access token + rotated refresh token.
+
+
+## ⚠️ Disclaimer
+This repo is for technical research only.
+Users must obey local laws and website terms of service.
+Illegal usage is prohibited. All liabilities belong to users.
+## 📌 Feedback
+Report bugs via https://github.com/LioranElkbank/gabber/issues
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
