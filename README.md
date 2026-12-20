@@ -253,3 +253,12 @@ Report bugs via https://github.com/LioranElkbank/gabber/issues
 
 
 Built with passion and caffeine.
+
+
+## 🔌 Extension Notes
+Compatibility varies by runtime version.
+Check release notes before upgrade.
+## 🤝 Contributing
+Feature requests and compatibility fixes are welcomed.
+## 📄 License
+MIT
